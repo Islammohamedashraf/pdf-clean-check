@@ -1,0 +1,42 @@
+{
+  "author": "Islam Shaaban",
+  "bin": {
+    "pdf-clean-check": "bin/pdf-clean-check.js"
+  },
+  "description": "Zero-dependency offline PDF privacy checker: metadata (Info/XMP), JavaScript/OpenAction, embedded files, annotations, hidden text (render mode 3), and encryption flag, with a scored JSON/text report.",
+  "engines": {
+    "node": ">=18"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "bin",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "pdf",
+    "privacy",
+    "metadata",
+    "xmp",
+    "javascript",
+    "embedded-files",
+    "annotations",
+    "hidden-text",
+    "offline",
+    "zero-dependency",
+    "cli"
+  ],
+  "license": "MIT",
+  "main": "src/index.js",
+  "name": "pdf-clean-check",
+  "scripts": {
+    "example": "node examples/example.js",
+    "test": "node --test test/checker.test.js"
+  },
+  "version": "0.1.0"
+}
